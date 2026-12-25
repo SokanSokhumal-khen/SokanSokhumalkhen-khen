@@ -1,4 +1,4 @@
 # Hi there 
   ## This is My Portfolio Profile 
-   -SPECIALIZE:TELECOM&NETWORKING
+   - SPECIALIZE:TELECOM&NETWORKING
      CADT
